@@ -7,6 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const keep = new Set([
   ".git",
   ".gitignore",
+  "README.md",
   "index.html",
   "lib",
   "package-lock.json",
